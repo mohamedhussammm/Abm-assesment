@@ -1,0 +1,21 @@
+# Task 1: Stealth Automation
+undetected-chromedriver>=3.5.4
+selenium>=4.15.0
+selenium-stealth>=1.0.6
+
+# Task 2: API Framework
+fastapi>=0.104.0
+uvicorn>=0.24.0
+pydantic>=2.5.0
+
+# Task 3: DOM Scraping
+playwright>=1.40.0
+Pillow>=10.1.0
+
+# Task 4: Architecture Diagrams
+diagrams>=0.23.4
+
+# Shared
+requests>=2.31.0
+aiohttp>=3.9.0
+python-dotenv>=1.0.0

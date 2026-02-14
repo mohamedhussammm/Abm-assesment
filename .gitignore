@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+venv/
+.venv/
+
+# Environment
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Task outputs (keep structure, ignore generated files)
+task1_automation/results/*.json
+task1_automation/results/*.csv
+task1_automation/results/*.txt
+!task1_automation/results/.gitkeep
+
+task3_scraping/allimages.json
+task3_scraping/visible_images_only.json
+task3_scraping/visible_text.json
+
+# Diagrams output
+task4_architecture/diagrams/*.png
+task4_architecture/diagrams/*.svg
+
+# Temp
+*.tmp
+*.log
